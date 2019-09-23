@@ -1,1 +1,1 @@
-![](https://www.gopherguides.com/assets/images/carousel/slide-training.png)
+![](https://gobuffalo.io/assets/images/logo_med.png)
