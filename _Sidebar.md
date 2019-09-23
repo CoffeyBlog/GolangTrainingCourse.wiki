@@ -1,0 +1,1 @@
+![](https://www.gopherguides.com/assets/images/carousel/slide-training.png)
